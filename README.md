@@ -6,11 +6,11 @@ von Lara Altgeld
 
 ### Repository:
 
-[Github Repository](https://github.com/Arutogerudo/Batteriestandskontrolle_Rasierer)
+[Github Repository](https://github.com/KarstenBeckerTHD/Software-Engineering-Musterbeispiel)
 
-### Tracking siehe Jira Board:
+### Tracking (Jira Board):
 
-[Jira Batteriestandskontrolle Rasierapparat](https://uniprojectslara.atlassian.net/jira/software/projects/SCRUM/boards/1)
+[Jira Batteriestandskontrolle Rasierapparat (Free-Abo ausgelaufen, daher kein Zugriff mehr)](https://uniprojectslara.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
 ### Teilfunktionalitäten
 
